@@ -1,13 +1,3 @@
----
-title: REN Gateway
-emoji: 🚀
-colorFrom: blue
-colorTo: purple
-sdk: docker
-app_port: 7860
-pinned: false
-license: mit
----
 
 # 🚀 REN Gateway
 
@@ -78,7 +68,7 @@ REN Gateway یک **سرور تونل** است که با FastAPI نوشته شد�
 https://<username>-<space>.hf.space
 ```
 
-این آدرس خودکار صفحه‌ی **ورود** را باز می‌کند (نیازی به افزودن دستی `/login` نیست).
+این آدرس خودکار صفحه‌ی **ورود** را باز می‌کند
 
 - 🔑 رمز عبور پیش‌فرض: `admin`
 - ⚠️ بلافاصله بعد از ورود، رمز را از بخش **Security** عوض کن.
